@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سطحة جدة | Jeddah Tow Truck Services - 24/7 Towing & Recovery</title>
+  <meta name="description" content="خدمات سطحة ونقل السيارات والمساعدة على الطريق في جدة على مدار 24 ساعة. اتصل الآن 0556537276 | 24/7 Tow Truck & Vehicle Recovery Services in Jeddah, Saudi Arabia." />
+  <meta name="keywords" content="سطحة جدة, نقل سيارات جدة, سطحة هيدروليك جدة, طوارئ السيارات جدة, Jeddah tow truck, car recovery Jeddah, roadside assistance Jeddah" />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Jeddah Tow Truck Services" />
+
+  <!-- Open Graph / Social Sharing Meta Tags -->
+  <meta property="og:title" content="سطحة جدة | Jeddah Tow Truck Services" />
+  <meta property="og:description" content="أسرع خدمة سطحة ونقل سيارات في جدة على مدار 24 ساعة. اتصل الآن 0556537276" />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts: Cairo (Arabic) & Inter (English) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brandYellow: '#FACC15',
+            brandYellowDark: '#EAB308',
+            brandBlack: '#0A0A0A',
+            brandDark: '#141414',
+            brandCard: '#1C1C1C'
+          },
+          fontFamily: {
+            arabic: ['Cairo', 'sans-serif'],
+            english: ['Inter', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <style>
+    body {
+      font-family: 'Cairo', 'Inter', sans-serif;
+      background-color: #0A0A0A;
+      color: #FFFFFF;
+      overflow-x: hidden;
+    }
+    .en-text {
+      font-family: 'Inter', sans-serif;
+      direction: ltr;
+      unicode-bidi: isolate;
+    }
+    .page-section {
+      display: none;
+      animation: fadeIn 0.35s ease-in-out;
+    }
+    .page-section.active {
+      display: block;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .hazard-stripe {
+      background: repeating-linear-gradient(
+        -45deg,
+        #FACC15,
+        #FACC15 12px,
+        #0A0A0A 12px,
+        #0A0A0A 24px
+      );
+      height: 6px;
+    }
+  </style>
+</head>
+<body class="bg-brandBlack text-white antialiased pb-20 md:pb-0">
+
+  <!-- Top Utility Contact Bar -->
+  <div class="bg-brandYellow text-brandBlack text-xs sm:text-sm font-bold py-2 px-4">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-3">
+        <span><i class="fa-solid fa-clock mr-1"></i> خدمة طوارئ 24/7 في جدة | <span class="en-text">24/7 Jeddah Emergency</span></span>
+      </div>
+      <div class="flex flex-wrap items-center gap-4">
+        <a href="tel:+966556537276" class="hover:underline flex items-center gap-1 en-text">
+          <i class="fa-solid fa-phone"></i> 0556537276
+        </a>
+        <a href="https://wa.me/966556537276" target="_blank" class="hover:underline flex items-center gap-1">
+          <i class="fa-brands fa-whatsapp"></i> واتساب / WhatsApp
+        </a>
+        <a href="mailto:420bhosdik@gmail.com" class="hidden sm:flex hover:underline items-center gap-1 en-text">
+          <i class="fa-solid fa-envelope"></i> 420bhosdik@gmail.com
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation -->
+  <header class="sticky top-0 z-40 bg-brandBlack/95 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Logo -->
+      <a href="#home" onclick="switchPage('home')" class="flex items-center gap-3 group">
+        <div class="w-12 h-12 rounded-xl bg-brandYellow text-brandBlack flex items-center justify-center text-2xl shadow-lg shadow-brandYellow/20 group-hover:scale-105 transition">
+          <i class="fa-solid fa-truck-pickup"></i>
+        </div>
+        <div>
+          <div class="text-lg sm:text-xl font-black tracking-tight text-white leading-none">سطحة جدة للخدمات</div>
+          <div class="text-xs font-bold text-brandYellow tracking-wider en-text mt-1">Jeddah Tow Truck Services</div>
+        </div>
+      </a>
+
+      <!-- Two-Page Navigation Tabs -->
+      <nav class="hidden md:flex items-center gap-2 bg-brandCard p-1.5 rounded-xl border border-white/10">
+        <button onclick="switchPage('home')" id="nav-home" class="nav-btn px-5 py-2 rounded-lg text-sm font-bold transition bg-brandYellow text-brandBlack">
+          الرئيسية <span class="en-text text-xs opacity-80 block sm:inline">| Home</span>
+        </button>
+        <button onclick="switchPage('contact')" id="nav-contact" class="nav-btn px-5 py-2 rounded-lg text-sm font-bold transition text-white/80 hover:text-white hover:bg-white/5">
+          الحجز والتواصل <span class="en-text text-xs opacity-80 block sm:inline">| Book & Contact</span>
+        </button>
+      </nav>
+
+      <!-- Desktop CTA -->
+      <div class="hidden lg:flex items-center gap-3">
+        <a href="tel:+966556537276" class="px-4 py-2.5 rounded-xl bg-white text-brandBlack font-bold text-sm hover:bg-brandYellow transition flex items-center gap-2 en-text">
+          <i class="fa-solid fa-phone-volume"></i> +966 55 653 7276
+        </a>
+        <button onclick="switchPage('contact')" class="px-4 py-2.5 rounded-xl bg-brandYellow text-brandBlack font-bold text-sm hover:bg-brandYellowDark transition">
+          احجز الآن | Book
+        </button>
+      </div>
+
+      <!-- Mobile Page Switcher Button -->
+      <button onclick="toggleMobileNav()" class="md:hidden w-10 h-10 rounded-lg bg-brandCard border border-white/10 flex items-center justify-center text-brandYellow">
+        <i class="fa-solid fa-bars text-lg"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown Nav -->
+    <div id="mobile-nav" class="hidden md:hidden bg-brandDark border-t border-white/10 px-4 py-3 space-y-2">
+      <button onclick="switchPage('home'); toggleMobileNav()" class="w-full text-right px-4 py-3 rounded-xl bg-brandYellow text-brandBlack font-bold flex justify-between items-center">
+        <span>الرئيسية</span>
+        <span class="en-text text-xs">Home</span>
+      </button>
+      <button onclick="switchPage('contact'); toggleMobileNav()" class="w-full text-right px-4 py-3 rounded-xl bg-brandCard text-white font-bold flex justify-between items-center border border-white/10">
+        <span>الحجز والتواصل</span>
+        <span class="en-text text-xs text-brandYellow">Book & Contact</span>
+      </button>
+    </div>
+    <div class="hazard-stripe"></div>
+  </header>
+
+  <!-- ==================== PAGE 1: HOME ==================== -->
+  <main id="page-home" class="page-section active">
+    
+    <!-- Hero Section -->
+    <section class="relative min-h-[82vh] flex items-center overflow-hidden">
+      <div class="absolute inset-0 z-0">
+        <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1920&q=80" alt="Jeddah Tow Truck Service" class="w-full h-full object-cover opacity-30" />
+        <div class="absolute inset-0 bg-gradient-to-t from-brandBlack via-brandBlack/70 to-brandBlack/60"></div>
+      </div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 w-full">
+        <div class="max-w-3xl">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brandYellow/15 border border-brandYellow/40 text-brandYellow text-xs sm:text-sm font-bold mb-6">
+            <span class="w-2.5 h-2.5 rounded-full bg-brandYellow animate-pulse"></span>
+            أسرع خدمة سطحة ونقل سيارات في جدة | <span class="en-text">Fastest Recovery in Jeddah</span>
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black leading-tight mb-4">
+            سطحة جدة لنقل السيارات والمساعدة على الطريق
+          </h1>
+          <h2 class="text-xl sm:text-2xl font-bold text-brandYellow mb-6 en-text">
+            Jeddah Tow Truck & 24/7 Vehicle Recovery Services
+          </h2>
+
+          <p class="text-gray-300 text-base sm:text-lg leading-relaxed mb-2">
+            نصلك خلال 15-30 دقيقة في جميع أحياء جدة والطرق السريعة. سحب السيارات المعطلة، سطحة هيدروليك للسيارات الفاخرة والرياضية، وخدمة طوارئ متوفرة على مدار الساعة.
+          </p>
+          <p class="text-gray-400 text-sm sm:text-base mb-8 en-text">
+            Arriving in 15–30 minutes across all Jeddah districts & highways. Broken car recovery, flatbed hydraulic towing for luxury cars, and 24/7 emergency roadside assistance.
+          </p>
+
+          <!-- Primary Hero Action Buttons -->
+          <div class="flex flex-wrap gap-3 sm:gap-4">
+            <a href="tel:+966556537276" class="px-6 py-4 rounded-xl bg-brandYellow text-brandBlack font-black text-base hover:bg-brandYellowDark transition shadow-lg shadow-brandYellow/25 flex items-center gap-3">
+              <i class="fa-solid fa-phone-volume text-lg"></i>
+              <div class="text-right">
+                <div class="leading-none">اتصل الآن: <span class="en-text">0556537276</span></div>
+                <div class="text-xs font-semibold en-text mt-0.5">Call Now 24/7</div>
+              </div>
+            </a>
+
+            <a href="https://wa.me/966556537276?text=السلام%20عليكم،%20أحتاج%20سطحة%20في%20جدة%20|%20Hello,%20I%20need%20a%20tow%20truck%20in%20Jeddah" target="_blank" class="px-6 py-4 rounded-xl bg-emerald-600 text-white font-bold text-base hover:bg-emerald-500 transition flex items-center gap-3">
+              <i class="fa-brands fa-whatsapp text-2xl"></i>
+              <div class="text-right">
+                <div class="leading-none">واتساب فوري</div>
+                <div class="text-xs font-normal en-text mt-0.5">WhatsApp Direct</div>
+              </div>
+            </a>
+
+            <button onclick="switchPage('contact')" class="px-6 py-4 rounded-xl bg-white/10 backdrop-blur border border-white/20 text-white font-bold text-base hover:bg-white/20 transition flex items-center gap-3">
+              <i class="fa-solid fa-calendar-check text-brandYellow text-lg"></i>
+              <div class="text-right">
+                <div class="leading-none">نموذج الحجز</div>
+                <div class="text-xs font-normal en-text mt-0.5">Book Online</div>
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Stats Strip -->
+    <section class="bg-brandDark border-y border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 text-center">
+          <div class="p-4 rounded-2xl bg-brandCard border border-white/5">
+            <div class="text-3xl sm:text-4xl font-black text-brandYellow en-text">15–30m</div>
+            <div class="font-bold text-white mt-1">سرعة الوصول</div>
+            <div class="text-xs text-gray-400 en-text">Fast Arrival in Jeddah</div>
+          </div>
+          <div class="p-4 rounded-2xl bg-brandCard border border-white/5">
+            <div class="text-3xl sm:text-4xl font-black text-brandYellow en-text">24/7</div>
+            <div class="font-bold text-white mt-1">خدمة متواصلة</div>
+            <div class="text-xs text-gray-400 en-text">Always Available</div>
+          </div>
+          <div class="p-4 rounded-2xl bg-brandCard border border-white/5">
+            <div class="text-3xl sm:text-4xl font-black text-brandYellow en-text">+5,000</div>
+            <div class="font-bold text-white mt-1">عملية نقل ناجحة</div>
+            <div class="text-xs text-gray-400 en-text">Vehicles Recovered</div>
+          </div>
+          <div class="p-4 rounded-2xl bg-brandCard border border-white/5">
+            <div class="text-3xl sm:text-4xl font-black text-brandYellow en-text">100%</div>
+            <div class="font-bold text-white mt-1">أمان وموثوقية</div>
+            <div class="text-xs text-gray-400 en-text">Safe & Insured Towing</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-brandYellow font-bold text-sm tracking-wider uppercase en-text">Our Services</span>
+        <h2 class="text-3xl sm:text-4xl font-black mt-2">خدماتنا المتميزة في جدة</h2>
+        <p class="text-gray-400 mt-2">نوفر جميع حلول سحب ونقل السيارات بأحدث السطحات الهيدروليك والعادية</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Service 1 -->
+        <div class="bg-brandCard rounded-2xl p-6 border border-white/10 hover:border-brandYellow/60 transition group">
+          <div class="w-14 h-14 rounded-xl bg-brandYellow/10 text-brandYellow flex items-center justify-center text-2xl mb-5 group-hover:bg-brandYellow group-hover:text-brandBlack transition">
+            <i class="fa-solid fa-car-burst"></i>
+          </div>
+          <h3 class="text-xl font-bold">سحب السيارات</h3>
+          <div class="text-sm font-semibold text-brandYellow en-text mb-3">Car Towing</div>
+          <p class="text-gray-400 text-sm leading-relaxed">سحب آمن وسريع لجميع أنواع السيارات الصغيرة والعائلية والدفع الرباعي داخل جدة.</p>
+          <p class="text-gray-500 text-xs mt-2 en-text">Safe and fast towing for sedans, SUVs, and family vehicles across Jeddah.</p>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="bg-brandCard rounded-2xl p-6 border border-white/10 hover:border-brandYellow/60 transition group">
+          <div class="w-14 h-14 rounded-xl bg-brandYellow/10 text-brandYellow flex items-center justify-center text-2xl mb-5 group-hover:bg-brandYellow group-hover:text-brandBlack transition">
+            <i class="fa-solid fa-truck-monster"></i>
+          </div>
+          <h3 class="text-xl font-bold">إنقاذ السيارات المعطلة</h3>
+          <div class="text-sm font-semibold text-brandYellow en-text mb-3">Broken Car Recovery</div>
+          <p class="text-gray-400 text-sm leading-relaxed">نقل السيارات المتعطلة أو المتعرضة لحوادث إلى الورش المعتمدة أو الوكالة أو التقديرات.</p>
+          <p class="text-gray-500 text-xs mt-2 en-text">Recovery of broken-down or accident vehicles to workshops, dealerships, or inspection centers.</p>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="bg-brandCard rounded-2xl p-6 border border-white/10 hover:border-brandYellow/60 transition group">
+          <div class="w-14 h-14 rounded-xl bg-brandYellow/10 text-brandYellow flex items-center justify-center text-2xl mb-5 group-hover:bg-brandYellow group-hover:text-brandBlack transition">
+            <i class="fa-solid fa-car-battery"></i>
+          </div>
+          <h3 class="text-xl font-bold">المساعدة على الطريق</h3>
+          <div class="text-sm font-semibold text-brandYellow en-text mb-3">Roadside Assistance</div>
+          <p class="text-gray-400 text-sm leading-relaxed">اشتراك بطارية، تغيير إطارات، توصيل وقود، وفتح السيارات المقفلة في أي وقت.</p>
+          <p class="text-gray-500 text-xs mt-2 en-text">Battery jump-start, flat tire change, fuel delivery, and lockout assistance anytime.</p>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="bg-brandCard rounded-2xl p-6 border border-white/10 hover:border-brandYellow/60 transition group">
+          <div class="w-14 h-14 rounded-xl bg-brandYellow/10 text-brandYellow flex items-center justify-center text-2xl mb-5 group-hover:bg-brandYellow group-hover:text-brandBlack transition">
+            <i class="fa-solid fa-route"></i>
+          </div>
+          <h3 class="text-xl font-bold">نقل السيارات بين المدن</h3>
+          <div class="text-sm font-semibold text-brandYellow en-text mb-3">Vehicle Transportation</div>
+          <p class="text-gray-400 text-sm leading-relaxed">نقل السيارات من جدة إلى مكة المكرمة، الطائف، الرياض، المدينة المنورة وباقي مدن المملكة.</p>
+          <p class="text-gray-500 text-xs mt-2 en-text">Intercity transport from Jeddah to Makkah, Taif, Riyadh, Madinah & across Saudi Arabia.</p>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="bg-brandCard rounded-2xl p-6 border border-white/10 hover:border-brandYellow/60 transition group">
+          <div class="w-14 h-14 rounded-xl bg-brandYellow/10 text-brandYellow flex items-center justify-center text-2xl mb-5 group-hover:bg-brandYellow group-hover:text-brandBlack transition">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+          </div>
+          <h3 class="text-xl font-bold">سطحة طوارئ 24/7</h3>
+          <div class="text-sm font-semibold text-brandYellow en-text mb-3">Emergency Towing</div>
+          <p class="text-gray-400 text-sm leading-relaxed">استجابة فورية على مدار الساعة لحالات الطوارئ على طريق الحرمين، الكورنيش، والملك فهد.</p>
+          <p class="text-gray-500 text-xs mt-2 en-text">Immediate 24/7 emergency dispatch on Al Haramain Rd, Corniche, and major highways.</p>
+        </div>
+
+        <!-- Service 6 -->
+        <div class="bg-brandCard rounded-2xl p-6 border border-white/10 hover:border-brandYellow/60 transition group">
+          <div class="w-14 h-14 rounded-xl bg-brandYellow/10 text-brandYellow flex items-center justify-center text-2xl mb-5 group-hover:bg-brandYellow group-hover:text-brandBlack transition">
+            <i class="fa-solid fa-gem"></i>
+          </div>
+          <h3 class="text-xl font-bold">سطحة هيدروليك فل داون</h3>
+          <div class="text-sm font-semibold text-brandYellow en-text mb-3">Hydraulic Flatbed Towing</div>
+          <p class="text-gray-400 text-sm leading-relaxed">مخصصة للسيارات الرياضية والمنخفضة والفاخرة لضمان التحميل والتنزيل بدون أي خدش.</p>
+          <p class="text-gray-500 text-xs mt-2 en-text">Full-down hydraulic flatbeds built for luxury, sports, and low-clearance vehicles.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works (3 Steps) -->
+    <section class="py-16 bg-brandDark border-y border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl font-black">كيف تطلب السطحة؟ | <span class="en-text text-brandYellow text-2xl">How It Works</span></h2>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="text-center p-6 rounded-2xl bg-brandCard border border-white/5">
+            <div class="w-14 h-14 mx-auto rounded-full bg-brandYellow text-brandBlack font-black text-2xl flex items-center justify-center mb-4">1</div>
+            <h3 class="font-bold text-lg">اتصل أو أرسل موقعك</h3>
+            <div class="text-xs text-brandYellow en-text mb-2">Call or Share Location</div>
+            <p class="text-gray-400 text-sm">اتصل على 0556537276 أو أرسل موقعك عبر واتساب مباشرة.</p>
+          </div>
+          <div class="text-center p-6 rounded-2xl bg-brandCard border border-white/5">
+            <div class="w-14 h-14 mx-auto rounded-full bg-brandYellow text-brandBlack font-black text-2xl flex items-center justify-center mb-4">2</div>
+            <h3 class="font-bold text-lg">تحديد السعر والوقت</h3>
+            <div class="text-xs text-brandYellow en-text mb-2">Instant Quote & ETA</div>
+            <p class="text-gray-400 text-sm">نعطيك السعر الواضح بدون رسوم مخفية مع موعد الوصول الدقيق.</p>
+          </div>
+          <div class="text-center p-6 rounded-2xl bg-brandCard border border-white/5">
+            <div class="w-14 h-14 mx-auto rounded-full bg-brandYellow text-brandBlack font-black text-2xl flex items-center justify-center mb-4">3</div>
+            <h3 class="font-bold text-lg">وصول السطحة ونقل السيارة</h3>
+            <div class="text-xs text-brandYellow en-text mb-2">Safe Arrival & Delivery</div>
+            <p class="text-gray-400 text-sm">تحميل آمن وتوصيل سيارتك إلى الوجهة المطلوبة بأمان تام.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Reviews -->
+    <section class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14">
+        <span class="text-brandYellow font-bold text-sm uppercase en-text">Testimonials</span>
+        <h2 class="text-3xl sm:text-4xl font-black mt-2">آراء عملائنا في جدة | <span class="en-text text-xl text-gray-400">Customer Reviews</span></h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-brandCard p-6 rounded-2xl border border-white/10">
+          <div class="text-brandYellow mb-3"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <p class="text-gray-300 text-sm mb-4">"خدمة ممتازة جداً وسريعة، تعطلت سيارتي في حي السلامة ووصلت السطحة خلال 20 دقيقة فقط. تعامل محترم وأسعار معقولة."</p>
+          <div class="font-bold text-white">أبو محمد الحربي</div>
+          <div class="text-xs text-gray-500">حي السلامة، جدة</div>
+        </div>
+
+        <div class="bg-brandCard p-6 rounded-2xl border border-white/10">
+          <div class="text-brandYellow mb-3"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <p class="text-gray-300 text-sm mb-4 en-text text-left">"Very professional and fast service! My car broke down near Al Corniche at midnight and they arrived in 25 minutes with a clean flatbed."</p>
+          <div class="font-bold text-white en-text text-left">Tariq Al-Otaibi</div>
+          <div class="text-xs text-gray-500 en-text text-left">Jeddah Corniche</div>
+        </div>
+
+        <div class="bg-brandCard p-6 rounded-2xl border border-white/10">
+          <div class="text-brandYellow mb-3"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <p class="text-gray-300 text-sm mb-4">"أفضل سطحة هيدروليك تعاملت معها، نقلت سيارتي من جدة إلى مكة بكل أمان واحترافية. أنصح بالتعامل معهم."</p>
+          <div class="font-bold text-white">فيصل الغامدي</div>
+          <div class="text-xs text-gray-500">حي أبحر الشمالية، جدة</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA Banner -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
+      <div class="bg-brandYellow text-brandBlack rounded-3xl p-8 sm:p-12 flex flex-col lg:flex-row items-center justify-between gap-6">
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-black">هل سيارتك متعطلة الآن؟</h2>
+          <p class="font-bold mt-1 en-text">Need a Tow Truck Right Now in Jeddah?</p>
+          <p class="text-sm mt-2 opacity-80">نحن جاهزون للتحرك فوراً إلى موقعك — تواصل معنا عبر الاتصال أو الواتساب أو الرسائل أو الإيميل.</p>
+        </div>
+        <div class="flex flex-wrap gap-3">
+          <a href="tel:+966556537276" class="px-6 py-3.5 rounded-xl bg-brandBlack text-white font-bold hover:bg-neutral-800 transition flex items-center gap-2 en-text">
+            <i class="fa-solid fa-phone"></i> 0556537276
+          </a>
+          <button onclick="switchPage('contact')" class="px-6 py-3.5 rounded-xl bg-white text-brandBlack font-bold hover:bg-gray-100 transition">
+            انتقل لصفحة الحجز | Book Now
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== PAGE 2: BOOK & CONTACT ==================== -->
+  <main id="page-contact" class="page-section">
+    <section class="py-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-brandYellow font-bold text-sm uppercase en-text">Booking & Dispatch Center</span>
+        <h1 class="text-3xl sm:text-4xl font-black mt-2">الحجز والتواصل المباشر</h1>
+        <p class="text-gray-400 mt-2">تواصل معنا بالطريقة التي تناسبك أو املأ النموذج لإرسال طلب السطحة فوراً</p>
+      </div>
+
+      <!-- 4-Channel Contact Hub -->
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-12">
+        <a href="tel:+966556537276" class="bg-brandCard p-6 rounded-2xl border border-white/10 hover:border-brandYellow transition text-center group">
+          <div class="w-12 h-12 mx-auto rounded-xl bg-brandYellow text-brandBlack flex items-center justify-center text-xl mb-3 group-hover:scale-110 transition">
+            <i class="fa-solid fa-phone-volume"></i>
+          </div>
+          <div class="font-bold">اتصال هاتفي | Call</div>
+          <div class="text-brandYellow font-bold mt-1 en-text">+966 55 653 7276</div>
+        </a>
+
+        <a href="https://wa.me/966556537276" target="_blank" class="bg-brandCard p-6 rounded-2xl border border-white/10 hover:border-emerald-500 transition text-center group">
+          <div class="w-12 h-12 mx-auto rounded-xl bg-emerald-600 text-white flex items-center justify-center text-2xl mb-3 group-hover:scale-110 transition">
+            <i class="fa-brands fa-whatsapp"></i>
+          </div>
+          <div class="font-bold">واتساب | WhatsApp</div>
+          <div class="text-emerald-400 font-bold mt-1 en-text">0556537276</div>
+        </a>
+
+        <a href="sms:+966556537276" class="bg-brandCard p-6 rounded-2xl border border-white/10 hover:border-blue-500 transition text-center group">
+          <div class="w-12 h-12 mx-auto rounded-xl bg-blue-600 text-white flex items-center justify-center text-xl mb-3 group-hover:scale-110 transition">
+            <i class="fa-solid fa-comment-sms"></i>
+          </div>
+          <div class="font-bold">رسالة نصية | SMS</div>
+          <div class="text-blue-400 font-bold mt-1 en-text">0556537276</div>
+        </a>
+
+        <a href="mailto:420bhosdik@gmail.com" class="bg-brandCard p-6 rounded-2xl border border-white/10 hover:border-brandYellow transition text-center group">
+          <div class="w-12 h-12 mx-auto rounded-xl bg-white text-brandBlack flex items-center justify-center text-xl mb-3 group-hover:scale-110 transition">
+            <i class="fa-solid fa-envelope"></i>
+          </div>
+          <div class="font-bold">البريد الإلكتروني | Email</div>
+          <div class="text-gray-300 text-xs font-bold mt-1 en-text break-all">420bhosdik@gmail.com</div>
+        </a>
+      </div>
+
+      <!-- Booking Form + Google Maps Grid -->
+      <div class="grid lg:grid-cols-2 gap-8 items-start">
+        
+        <!-- Booking Form -->
+        <div class="bg-brandCard p-6 sm:p-8 rounded-3xl border border-white/10">
+          <h2 class="text-2xl font-black mb-1">احجز سطحة الآن</h2>
+          <p class="text-sm text-brandYellow en-text mb-6">Request a Tow Truck</p>
+
+          <form id="booking-form" class="space-y-4">
+            <div>
+              <label class="block text-sm font-bold mb-1.5">الاسم الكامل | <span class="en-text text-gray-400">Customer Name</span></label>
+              <input type="text" id="cust-name" required placeholder="مثال: أحمد / Ahmed" class="w-full px-4 py-3 rounded-xl bg-brandBlack border border-white/15 focus:border-brandYellow outline-none text-white" />
+            </div>
+
+            <div>
+              <label class="block text-sm font-bold mb-1.5">رقم الجوال | <span class="en-text text-gray-400">Phone Number</span></label>
+              <input type="tel" id="cust-phone" required placeholder="05XXXXXXXX" class="w-full px-4 py-3 rounded-xl bg-brandBlack border border-white/15 focus:border-brandYellow outline-none text-white en-text text-left" />
+            </div>
+
+            <div>
+              <label class="block text-sm font-bold mb-1.5">موقع الاستلام | <span class="en-text text-gray-400">Pickup Location</span></label>
+              <input type="text" id="cust-pickup" required placeholder="اسم الحي أو الشارع في جدة" class="w-full px-4 py-3 rounded-xl bg-brandBlack border border-white/15 focus:border-brandYellow outline-none text-white" />
+              <div class="flex flex-wrap gap-1.5 mt-2">
+                <button type="button" onclick="setPickup('حي أبحر الشمالية')" class="text-xs px-2.5 py-1 rounded-lg bg-white/5 hover:bg-brandYellow hover:text-brandBlack transition">أبحر</button>
+                <button type="button" onclick="setPickup('حي السلامة')" class="text-xs px-2.5 py-1 rounded-lg bg-white/5 hover:bg-brandYellow hover:text-brandBlack transition">السلامة</button>
+                <button type="button" onclick="setPickup('طريق الحرمين')" class="text-xs px-2.5 py-1 rounded-lg bg-white/5 hover:bg-brandYellow hover:text-brandBlack transition">طريق الحرمين</button>
+                <button type="button" onclick="setPickup('حي الحمدانية')" class="text-xs px-2.5 py-1 rounded-lg bg-white/5 hover:bg-brandYellow hover:text-brandBlack transition">الحمدانية</button>
+                <button type="button" onclick="setPickup('الكورنيش')" class="text-xs px-2.5 py-1 rounded-lg bg-white/5 hover:bg-brandYellow hover:text-brandBlack transition">الكورنيش</button>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-sm font-bold mb-1.5">الوجهة المطلوبة | <span class="en-text text-gray-400">Destination</span></label>
+              <input type="text" id="cust-dest" required placeholder="الورشة، الوكالة، أو المدينة" class="w-full px-4 py-3 rounded-xl bg-brandBlack border border-white/15 focus:border-brandYellow outline-none text-white" />
+            </div>
+
+            <div>
+              <label class="block text-sm font-bold mb-1.5">نوع السيارة | <span class="en-text text-gray-400">Vehicle Type</span></label>
+              <select id="cust-vehicle" class="w-full px-4 py-3 rounded-xl bg-brandBlack border border-white/15 focus:border-brandYellow outline-none text-white">
+                <option value="سيدان / Sedan">سيدان / Sedan</option>
+                <option value="دفع رباعي / SUV">دفع رباعي / SUV</option>
+                <option value="سيارة رياضية أو فاخرة / Luxury & Sports">سيارة رياضية أو فاخرة / Luxury & Sports</option>
+                <option value="وانيت أو شاحنة صغيرة / Pickup">وانيت أو شاحنة صغيرة / Pickup</option>
+                <option value="دراجة نارية / Motorcycle">دراجة نارية / Motorcycle</option>
+              </select>
+            </div>
+
+            <button type="submit" class="w-full py-4 rounded-xl bg-brandYellow text-brandBlack font-black text-base hover:bg-brandYellowDark transition flex items-center justify-center gap-2 mt-2">
+              <i class="fa-solid fa-paper-plane"></i>
+              إرسال الطلب الآن | Submit Booking
+            </button>
+          </form>
+        </div>
+
+        <!-- Map & Coverage -->
+        <div class="space-y-6">
+          <div class="bg-brandCard p-4 rounded-3xl border border-white/10 overflow-hidden">
+            <div class="px-2 pb-3 flex items-center justify-between">
+              <div>
+                <h3 class="font-bold text-lg">موقعنا وتغطيتنا في جدة</h3>
+                <span class="text-xs text-gray-400 en-text">Google Maps — Jeddah Service Area</span>
+              </div>
+              <i class="fa-solid fa-location-dot text-brandYellow text-xl"></i>
+            </div>
+            <div class="rounded-2xl overflow-hidden h-80 border border-white/10">
+              <iframe 
+                src="https://www.google.com/maps?q=Jeddah,Saudi+Arabia&output=embed" 
+                width="100%" 
+                height="100%" 
+                style="border:0; filter: grayscale(20%) contrast(1.05);" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+          </div>
+
+          <div class="bg-brandCard p-6 rounded-3xl border border-white/10">
+            <h3 class="font-bold text-lg mb-3">الأحياء التي نغطيها | <span class="en-text text-sm text-brandYellow">Coverage Areas</span></h3>
+            <div class="flex flex-wrap gap-2 text-xs font-semibold">
+              <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10">أبحر الشمالية والجنوبية</span>
+              <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10">الحمدانية</span>
+              <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10">السلامة والروضة</span>
+              <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10">الشاطئ والكورنيش</span>
+              <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10">السامر والصفا</span>
+              <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10">طريق الحرمين</span>
+              <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10">حي العزيزية</span>
+              <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10">المنطقة الصناعية</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Booking Confirmation Modal -->
+  <div id="confirm-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4">
+    <div class="bg-brandCard border border-brandYellow/50 rounded-3xl max-w-md w-full p-6 text-center shadow-2xl">
+      <div class="w-16 h-16 mx-auto rounded-full bg-brandYellow/20 text-brandYellow flex items-center justify-center text-3xl mb-4">
+        <i class="fa-solid fa-check"></i>
+      </div>
+      <h3 class="text-2xl font-black mb-1">تم تجهيز طلبك!</h3>
+      <p class="text-sm text-brandYellow en-text mb-4">Your Request is Ready</p>
+      <p class="text-gray-300 text-sm mb-6">اختر طريقة إرسال التفاصيل لإتمام الحجز فوراً:</p>
+      
+      <div class="space-y-3">
+        <a id="modal-wa-link" href="#" target="_blank" class="w-full py-3.5 rounded-xl bg-emerald-600 text-white font-bold flex items-center justify-center gap-2 hover:bg-emerald-500 transition">
+          <i class="fa-brands fa-whatsapp text-xl"></i> إرسال عبر واتساب | Send via WhatsApp
+        </a>
+        <a id="modal-mail-link" href="#" class="w-full py-3.5 rounded-xl bg-white text-brandBlack font-bold flex items-center justify-center gap-2 hover:bg-gray-200 transition">
+          <i class="fa-solid fa-envelope"></i> إرسال عبر الإيميل | Send via Email
+        </a>
+        <button onclick="closeModal()" class="w-full py-3 rounded-xl bg-white/10 text-gray-300 font-bold hover:bg-white/20 transition">
+          إغلاق | Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-brandDark border-t border-white/10 py-10 mt-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-right">
+      <div>
+        <div class="text-lg font-black text-white">سطحة جدة للخدمات | <span class="text-brandYellow en-text">Jeddah Tow Truck Services</span></div>
+        <div class="text-xs text-gray-400 mt-1">جميع الحقوق محفوظة © 2026 | خدمة 24/7 في جدة، المملكة العربية السعودية</div>
+      </div>
+      <div class="flex flex-wrap justify-center gap-4 text-sm font-bold en-text">
+        <a href="tel:+966556537276" class="text-brandYellow hover:underline"><i class="fa-solid fa-phone mr-1"></i> 0556537276</a>
+        <a href="https://wa.me/966556537276" target="_blank" class="text-emerald-400 hover:underline"><i class="fa-brands fa-whatsapp mr-1"></i> WhatsApp</a>
+        <a href="mailto:420bhosdik@gmail.com" class="text-gray-300 hover:underline"><i class="fa-solid fa-envelope mr-1"></i> 420bhosdik@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Bar -->
+  <div class="fixed bottom-0 inset-x-0 z-40 md:hidden bg-brandBlack/95 backdrop-blur-md border-t border-white/15 grid grid-cols-4 text-center py-2">
+    <a href="tel:+966556537276" class="flex flex-col items-center justify-center text-brandYellow text-xs font-bold">
+      <i class="fa-solid fa-phone text-lg mb-0.5"></i> اتصال
+    </a>
+    <a href="https://wa.me/966556537276" target="_blank" class="flex flex-col items-center justify-center text-emerald-400 text-xs font-bold">
+      <i class="fa-brands fa-whatsapp text-lg mb-0.5"></i> واتساب
+    </a>
+    <a href="sms:+966556537276" class="flex flex-col items-center justify-center text-blue-400 text-xs font-bold">
+      <i class="fa-solid fa-comment-sms text-lg mb-0.5"></i> رسالة
+    </a>
+    <a href="mailto:420bhosdik@gmail.com" class="flex flex-col items-center justify-center text-white text-xs font-bold">
+      <i class="fa-solid fa-envelope text-lg mb-0.5"></i> إيميل
+    </a>
+  </div>
+
+  <!-- Scripts -->
+  <script>
+    const CONTACT_CONFIG = {
+      phone: '+966556537276',
+      displayPhone: '0556537276',
+      whatsapp: '966556537276',
+      email: '420bhosdik@gmail.com'
+    };
+
+    function switchPage(pageId) {
+      document.querySelectorAll('.page-section').forEach(sec => sec.classList.remove('active'));
+      document.getElementById('page-' + pageId).classList.add('active');
+
+      const navHome = document.getElementById('nav-home');
+      const navContact = document.getElementById('nav-contact');
+
+      if (pageId === 'home') {
+        navHome.className = 'nav-btn px-5 py-2 rounded-lg text-sm font-bold transition bg-brandYellow text-brandBlack';
+        navContact.className = 'nav-btn px-5 py-2 rounded-lg text-sm font-bold transition text-white/80 hover:text-white hover:bg-white/5';
+      } else {
+        navContact.className = 'nav-btn px-5 py-2 rounded-lg text-sm font-bold transition bg-brandYellow text-brandBlack';
+        navHome.className = 'nav-btn px-5 py-2 rounded-lg text-sm font-bold transition text-white/80 hover:text-white hover:bg-white/5';
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function toggleMobileNav() {
+      document.getElementById('mobile-nav').classList.toggle('hidden');
+    }
+
+    function setPickup(place) {
+      document.getElementById('cust-pickup').value = place;
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('confirm-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    document.getElementById('booking-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('cust-name').value.trim();
+      const phone = document.getElementById('cust-phone').value.trim();
+      const pickup = document.getElementById('cust-pickup').value.trim();
+      const dest = document.getElementById('cust-dest').value.trim();
+      const vehicle = document.getElementById('cust-vehicle').value;
+
+      const msg = `طلب سطحة جديد | New Tow Request\n\nالاسم / Name: ${name}\nالجوال / Phone: ${phone}\nموقع الاستلام / Pickup: ${pickup}\nالوجهة / Destination: ${dest}\nنوع السيارة / Vehicle: ${vehicle}`;
+
+      const waUrl = `https://wa.me/${CONTACT_CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`;
+      const mailUrl = `mailto:${CONTACT_CONFIG.email}?subject=${encodeURIComponent('طلب سطحة - ' + name)}&body=${encodeURIComponent(msg)}`;
+
+      document.getElementById('modal-wa-link').href = waUrl;
+      document.getElementById('modal-mail-link').href = mailUrl;
+
+      const modal = document.getElementById('confirm-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    });
+  </script>
+</body>
+</html>
